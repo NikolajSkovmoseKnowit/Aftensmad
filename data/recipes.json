@@ -1,7 +1,100 @@
 {
   "schemaVersion": 2,
-  "exportedAt": "2026-10-05T13:42:23.944Z",
+  "exportedAt": "2026-11-13T16:28:50.258Z",
   "recipes": [
+    {
+      "id": "977f6730-cbfb-4525-bbe6-f31e958a0796",
+      "type": "manual",
+      "title": "Panangcurry med kylling og peberfrugt",
+      "description": "En smagfuld og cremet thaiklassiker med mør kylling, kokosmælk og sprøde grøntsager, der hurtigt bliver en favorit på middagsbordet.",
+      "ingredients": [
+        {
+          "kind": "ingredient",
+          "ingredientId": "b9d4d653-3565-47bf-a7e3-e997ad878df7",
+          "amount": 500,
+          "unit": "g",
+          "note": "i strimler"
+        },
+        {
+          "kind": "ingredient",
+          "ingredientId": "225c65ea-c246-466e-bb2a-1e47376041b7",
+          "amount": 1,
+          "unit": "spsk",
+          "note": "til stegning"
+        },
+        {
+          "kind": "ingredient",
+          "ingredientId": "0e5cfebf-e441-46e7-aeae-d71c9ea2bf61",
+          "amount": 2,
+          "unit": "spsk",
+          "note": ""
+        },
+        {
+          "kind": "ingredient",
+          "ingredientId": "810c7b3c-2807-42b0-8313-0b2255a9c034",
+          "amount": 400,
+          "unit": "ml",
+          "note": "1 dåse"
+        },
+        {
+          "kind": "ingredient",
+          "ingredientId": "8f2e9a19-b822-426f-8f6d-2cd6084bbc56",
+          "amount": 1,
+          "unit": "stk",
+          "note": "i strimler"
+        },
+        {
+          "kind": "ingredient",
+          "ingredientId": "55c82947-70eb-4103-a150-66c7c2848762",
+          "amount": 150,
+          "unit": "g",
+          "note": "halverede"
+        },
+        {
+          "kind": "ingredient",
+          "ingredientId": "8d5d92fd-b26e-451b-a7f3-8a76d7d8946e",
+          "amount": 1,
+          "unit": "spsk",
+          "note": ""
+        },
+        {
+          "kind": "ingredient",
+          "ingredientId": "b962abd2-ced2-4d5f-8b7d-08b2a622a853",
+          "amount": 1,
+          "unit": "tsk",
+          "note": ""
+        },
+        {
+          "kind": "ingredient",
+          "ingredientId": "11699789-4d4b-46bc-bf5d-ab568e60d9ee",
+          "amount": 1,
+          "unit": "stk",
+          "note": "saften heraf"
+        },
+        {
+          "kind": "ingredient",
+          "ingredientId": "05105dea-baac-4a29-844a-c28a2c8b9719",
+          "amount": 3,
+          "unit": "dl",
+          "note": "kogt efter anvisning"
+        }
+      ],
+      "steps": [
+        "Kog jasminrisene efter anvisningen på pakken.",
+        "Varm rapsolien op i en dyb pande eller wok ved middel varme.",
+        "Tilsæt panang currypasta og svits den i cirka 1 minut, indtil den dufter.",
+        "Kom kyllingestrimlerne i panden og brun dem af i 3-4 minutter.",
+        "Hæld kokosmælk i panden og lad det simre i 5 minutter.",
+        "Tilsæt peberfrugt og sukkerærter, og lad det simre videre i 3-4 minutter, så grøntsagerne beholder deres sprødhed.",
+        "Smag curryen til med fiskesauce, sukker og friskpresset limesaft.",
+        "Server den varme panangcurry sammen med de nykogte jasminris."
+      ],
+      "sourceUrl": "",
+      "aiGenerated": true,
+      "aiModel": "gemini-3.5-flash",
+      "createdAt": 1794587327732,
+      "updatedAt": 1794587327732
+    },
     {
       "id": "e0c2848d-3844-4b7c-9929-f29826670d87",
       "type": "manual",
@@ -1864,6 +1957,48 @@
       "name": "hokkaido",
       "createdAt": 1791207741430,
       "updatedAt": 1791207741430
+    },
+    {
+      "id": "b9d4d653-3565-47bf-a7e3-e997ad878df7",
+      "name": "kyllingebryst",
+      "createdAt": 1794587327735,
+      "updatedAt": 1794587327735
+    },
+    {
+      "id": "0e5cfebf-e441-46e7-aeae-d71c9ea2bf61",
+      "name": "panang currypasta",
+      "createdAt": 1794587327735,
+      "updatedAt": 1794587327735
+    },
+    {
+      "id": "55c82947-70eb-4103-a150-66c7c2848762",
+      "name": "sukkerærter",
+      "createdAt": 1794587327736,
+      "updatedAt": 1794587327736
+    },
+    {
+      "id": "8d5d92fd-b26e-451b-a7f3-8a76d7d8946e",
+      "name": "fiskesauce",
+      "createdAt": 1794587327736,
+      "updatedAt": 1794587327736
+    },
+    {
+      "id": "b962abd2-ced2-4d5f-8b7d-08b2a622a853",
+      "name": "sukker",
+      "createdAt": 1794587327736,
+      "updatedAt": 1794587327736
+    },
+    {
+      "id": "11699789-4d4b-46bc-bf5d-ab568e60d9ee",
+      "name": "lime",
+      "createdAt": 1794587327736,
+      "updatedAt": 1794587327736
+    },
+    {
+      "id": "05105dea-baac-4a29-844a-c28a2c8b9719",
+      "name": "jasminris",
+      "createdAt": 1794587327736,
+      "updatedAt": 1794587327736
     }
   ]
 }
