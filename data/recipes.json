@@ -1,7 +1,120 @@
 {
   "schemaVersion": 2,
-  "exportedAt": "2026-11-13T16:28:50.258Z",
+  "exportedAt": "2026-12-10T13:01:09.621Z",
   "recipes": [
+    {
+      "id": "3c71255e-7f01-48b6-8996-8c8868a5eaab",
+      "type": "manual",
+      "title": "Mætende shakshuka med kikærter og feta",
+      "description": "En skøn vegetarisk ret i en sund udgave, hvor pocheret æg og proteinrige kikærter simrer i en krydret tomatsauce.",
+      "ingredients": [
+        {
+          "kind": "ingredient",
+          "ingredientId": "d709c420-68d4-4ecb-85ff-a89d2acbe6b9",
+          "amount": 2,
+          "unit": "spsk",
+          "note": ""
+        },
+        {
+          "kind": "ingredient",
+          "ingredientId": "8078cf8f-cc0b-4c88-9ca6-09806751ab91",
+          "amount": 1,
+          "unit": "stk",
+          "note": "finthakket"
+        },
+        {
+          "kind": "ingredient",
+          "ingredientId": "bd05c95c-478a-4d24-9bd4-8aa1c3b9bc53",
+          "amount": 2,
+          "unit": "fed",
+          "note": "finthakket"
+        },
+        {
+          "kind": "ingredient",
+          "ingredientId": "8f2e9a19-b822-426f-8f6d-2cd6084bbc56",
+          "amount": 1,
+          "unit": "stk",
+          "note": "i tern"
+        },
+        {
+          "kind": "ingredient",
+          "ingredientId": "f408b4f8-8531-4f1e-9366-7bf5960f559d",
+          "amount": 1,
+          "unit": "dåse",
+          "note": "drænede"
+        },
+        {
+          "kind": "ingredient",
+          "ingredientId": "7e1545d3-3624-4e3d-a77a-ff63b9b36acc",
+          "amount": 1,
+          "unit": "tsk",
+          "note": ""
+        },
+        {
+          "kind": "ingredient",
+          "ingredientId": "85a5c922-0eae-4e79-8c20-175c644bdf2e",
+          "amount": 1,
+          "unit": "tsk",
+          "note": ""
+        },
+        {
+          "kind": "ingredient",
+          "ingredientId": "7a90d284-f529-4f85-8e49-f9c3dddedb32",
+          "amount": 800,
+          "unit": "g",
+          "note": ""
+        },
+        {
+          "kind": "ingredient",
+          "ingredientId": "90b36e72-204a-478c-ac58-5598475e8411",
+          "amount": 4,
+          "unit": "stk",
+          "note": ""
+        },
+        {
+          "kind": "ingredient",
+          "ingredientId": "ab5fc288-6d2c-4290-88a9-cc80ddecf582",
+          "amount": 100,
+          "unit": "g",
+          "note": "smuldret"
+        },
+        {
+          "kind": "ingredient",
+          "ingredientId": "adaab838-27a8-4fa5-bdbe-af4633abeff5",
+          "amount": 1,
+          "unit": "håndfuld",
+          "note": "grofthakket"
+        },
+        {
+          "kind": "ingredient",
+          "ingredientId": "500acd03-75da-4608-aca9-ff92bd2c0e11",
+          "amount": 0.5,
+          "unit": "tsk",
+          "note": ""
+        },
+        {
+          "kind": "ingredient",
+          "ingredientId": "b5cc82f8-97b2-4af3-87b1-f36fec7d3ceb",
+          "amount": 0.25,
+          "unit": "tsk",
+          "note": ""
+        }
+      ],
+      "steps": [
+        "Varm olivenolien op i en dyb pande ved middel varme.",
+        "Sauter finthakket løg, hvidløg og peberfrugt i 4-5 minutter, til grøntsagerne er bløde.",
+        "Tilsæt spidskommen og karry, og lad krydderierne svitse med i 1 minut.",
+        "Hæld de hakkede tomater og drænede kikærter i panden, og lad saucen simre i 10 minutter. Smag til med salt og peber.",
+        "Lav 4 små fordybninger i saucen med en ske, og slå et æg ud i hver fordybning.",
+        "Læg låg på panden, og lad æggene pochere i 6-8 minutter, til hviderne er stivnede.",
+        "Drys med smuldret feta og frisk persille inden servering."
+      ],
+      "sourceUrl": "",
+      "aiGenerated": true,
+      "aiModel": "gemini-3.5-flash",
+      "createdAt": 1796907667097,
+      "updatedAt": 1796907667097
+    },
     {
       "id": "977f6730-cbfb-4525-bbe6-f31e958a0796",
       "type": "manual",
